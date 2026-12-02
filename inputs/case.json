@@ -1,0 +1,244 @@
+{
+  "pieces": {
+    "A": {
+      "freeLimit": 2,
+      "supportLimit": 3,
+      "held": [
+        "left",
+        "right"
+      ]
+    },
+    "B": {
+      "freeLimit": 2,
+      "supportLimit": 3,
+      "held": [
+        "independent"
+      ]
+    }
+  },
+  "packages": {
+    "self": {
+      "support": []
+    },
+    "cradle": {
+      "support": [
+        "left"
+      ]
+    }
+  },
+  "force": [
+    [
+      "A",
+      "right",
+      "m1",
+      [
+        3,
+        4
+      ],
+      1
+    ],
+    [
+      "A",
+      "right",
+      "m1",
+      [
+        0,
+        1
+      ],
+      3
+    ],
+    [
+      "A",
+      "right",
+      "m1",
+      [
+        0,
+        0
+      ],
+      5
+    ],
+    [
+      "A",
+      "left",
+      "m1",
+      [
+        0,
+        0
+      ],
+      5
+    ],
+    [
+      "B",
+      "independent",
+      "mB",
+      [
+        0,
+        0
+      ],
+      6
+    ]
+  ],
+  "shape": [
+    [
+      "A",
+      "edge",
+      "m1",
+      [
+        1,
+        2
+      ],
+      1
+    ],
+    [
+      "A",
+      "edge",
+      "m1",
+      [
+        1,
+        2
+      ],
+      3
+    ],
+    [
+      "A",
+      "freeLoad",
+      "m1",
+      [
+        3,
+        4
+      ],
+      6
+    ],
+    [
+      "A",
+      "cradleSupported",
+      "m1",
+      [
+        1,
+        2
+      ],
+      7
+    ],
+    [
+      "B",
+      "edge",
+      "mB",
+      [
+        1,
+        2
+      ],
+      7
+    ]
+  ],
+  "history": [
+    [
+      "forceCmd",
+      "A",
+      "right",
+      0,
+      2
+    ],
+    [
+      "bufferBook",
+      "A",
+      3
+    ],
+    [
+      "supportMounted",
+      "A",
+      "left",
+      4
+    ],
+    [
+      "supportMounted",
+      "A",
+      "cradle",
+      "left",
+      4
+    ]
+  ],
+  "buffer": {
+    "capacity": 1,
+    "independent": [
+      "B"
+    ]
+  },
+  "inputs": {
+    "settle": [
+      "settleSeen",
+      "A",
+      "right",
+      5
+    ],
+    "ask": [
+      [
+        "ask",
+        "A",
+        "self",
+        4
+      ],
+      [
+        "ask",
+        "A",
+        "cradle",
+        6
+      ],
+      [
+        "ask",
+        "B",
+        "self",
+        6
+      ]
+    ],
+    "receipt": [
+      "take",
+      "A",
+      "cradle",
+      8
+    ],
+    "detach": [
+      "detach",
+      "A",
+      "left",
+      9
+    ],
+    "settleLeft": [
+      "settleSeen",
+      "A",
+      "left",
+      5
+    ],
+    "settleB": [
+      "settleSeen",
+      "B",
+      "independent",
+      6
+    ],
+    "braceReleased": [
+      "detach",
+      "A",
+      "left",
+      "oldFixture",
+      9
+    ]
+  },
+  "controls": {
+    "other": [
+      "ask",
+      "C",
+      "self",
+      7
+    ],
+    "late": [
+      "force",
+      "A",
+      "right",
+      "m0",
+      [
+        0,
+        0
+      ],
+      3
+    ]
+  }
+}
